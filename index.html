@@ -153,7 +153,6 @@ $('#mc').onclick=()=>$('#md').classList.remove('on');
 $('#mo').onclick=()=>{const T=L[lg],c=C[cur],s=$('#m1').value,e=$('#m2').value,n=$('#fn').value.trim(),p=$('#fp').value.trim();
 if(!sum()||s<t0){$('#me').textContent=T.e2;return}if(!n||!p){$('#me').textContent=T.e1;return}
 if(busy(cur,s,e)){$('#me').textContent=T.e3;return}
-
 const k=nd(s,e),tt=c[9]?(lg==='pt'?' Total estimado: ':' Estimated total: ')+fm(k*c[9])+'.':'';
 window.open(wl(T.msg(c[0]+' – '+(lg==='pt'?c[3]:c[2]),c[7]||'—',s,e,T.days(k),tt,n,p)),'_blank');
 $('#md').classList.remove('on');$('#d1').value=s;$('#d2').value=e;render()};
